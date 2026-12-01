@@ -1,0 +1,29 @@
+.courier-v2 {
+  --c2-paper: #F9FAFB;
+  --c2-surface: #FFFFFF;
+  --c2-ink: #14213D;
+  --c2-slate: #4B5565;
+  --c2-cobalt: #1D4ED8;
+  --c2-cobalt-hover: #1E40AF;
+  --c2-amber: #D97706;
+  --c2-rule: #E2E8F0;
+
+  background-color: var(--c2-paper);
+  color: var(--c2-ink);
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.c2-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.c2-transition {
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .c2-transition {
+    transition: none;
+  }
+}
