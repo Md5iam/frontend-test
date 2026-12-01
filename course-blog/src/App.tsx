@@ -4,6 +4,8 @@ import Frontend2Page from './pages/frontend-2/Frontend2Page'
 import Frontend3Page from './pages/frontend-3/Frontend3Page'
 import { DashboardPage } from './pages/frontend-4/DashboardPage'
 import { HeroPage } from './pages/frontend-4/HeroPage'
+import Frontend5Page from './pages/frontend-5/Frontend5Page'
+import Frontend6Page from './pages/frontend-6/Frontend6Page'
 
 function normalizePath(pathname: string): string {
   const trimmed = pathname.replace(/\/+$/, '')
@@ -37,6 +39,14 @@ export default function App() {
 
   if (pathname === '/frontend/3') {
     return <Frontend3Page />
+  }
+
+  if (pathname === '/frontend/5') {
+    return <Frontend5Page />
+  }
+
+  if (pathname === '/frontend/6') {
+    return <Frontend6Page />
   }
 
   if (pathname === '/frontend/4/dashboard') {
