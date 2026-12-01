@@ -1,0 +1,62 @@
+.organic-courier {
+  --org-sand: #E8DCC7;
+  --org-oat: #D4B895;
+  --org-sage: #8B9D83;
+  --org-clay: #B08B6E;
+  --org-terracotta: #C66B3D;
+  --org-terracotta-deep: #A8542B;
+  --org-ochre: #C08E3A;
+  --org-moss: #606C38;
+  --org-umber: #3A2E24;
+  --org-bark: #5E4E3E;
+
+  background-color: var(--org-sand);
+  color: var(--org-umber);
+  font-family: 'Epilogue', sans-serif;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.organic-display {
+  font-family: 'Fraunces', serif;
+  font-variation-settings: 'opsz' 72;
+}
+
+.organic-grain {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='organicNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23organicNoise)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+@keyframes organicBreathe {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  50% {
+    transform: translateY(-4px) scale(1.012);
+  }
+}
+
+.organic-breathe {
+  animation: organicBreathe 5.5s ease-in-out infinite;
+}
+
+.organic-transition {
+  transition-property: background-color, border-color, color, transform, opacity, box-shadow;
+  transition-duration: 380ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .organic-breathe {
+    animation: none;
+  }
+  .organic-transition {
+    transition-duration: 0ms;
+  }
+}
