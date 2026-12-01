@@ -1,0 +1,70 @@
+.lofi-courier {
+  --lofi-paper: #E8E0C0;
+  --lofi-paper-alt: #EDE4CF;
+  --lofi-ink: #1A1815;
+  --lofi-magenta: #FF006E;
+  --lofi-cyan: #00FFCC;
+
+  background-color: var(--lofi-paper);
+  color: var(--lofi-ink);
+  font-family: Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.lofi-serif {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.lofi-sans {
+  font-family: Helvetica, Arial, sans-serif;
+}
+
+.lofi-mono {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+/* Risograph 2-4px RGB channel offset */
+.lofi-riso {
+  text-shadow: 3px 0 #FF006E, -3px 0 #00FFCC;
+}
+
+.lofi-riso-sm {
+  text-shadow: 2px 0 #FF006E, -2px 0 #00FFCC;
+}
+
+/* Halftone dot tile texture */
+.lofi-halftone {
+  background-image: radial-gradient(#1A1815 1.35px, transparent 1.35px);
+  background-size: 8px 8px;
+}
+
+.lofi-halftone-pink {
+  background-image: radial-gradient(#FF006E 1.25px, transparent 1.25px);
+  background-size: 7px 7px;
+}
+
+/* Off-grid rotated elements (2-8 deg) */
+.lofi-tilt-left {
+  transform: rotate(-2.5deg);
+}
+
+.lofi-tilt-right {
+  transform: rotate(3deg);
+}
+
+.lofi-tilt-stamp {
+  transform: rotate(-5.5deg);
+}
+
+.lofi-tilt-badge {
+  transform: rotate(2.2deg);
+}
+
+/* Hard offset ink border */
+.lofi-box {
+  background-color: var(--lofi-paper-alt);
+  border: 2px solid var(--lofi-ink);
+  box-shadow: 4px 4px 0 var(--lofi-ink);
+}

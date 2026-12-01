@@ -1,6 +1,9 @@
 import { useEffect, useState } from 'react'
 import Frontend1Page from './pages/frontend-1/Frontend1Page'
 import Frontend2Page from './pages/frontend-2/Frontend2Page'
+import Frontend3Page from './pages/frontend-3/Frontend3Page'
+import { DashboardPage } from './pages/frontend-4/DashboardPage'
+import { HeroPage } from './pages/frontend-4/HeroPage'
 
 function normalizePath(pathname: string): string {
   const trimmed = pathname.replace(/\/+$/, '')
@@ -21,6 +24,7 @@ export default function App() {
   function navigate(to: string) {
     window.history.pushState({}, '', to)
     setPathname(normalizePath(to))
+    window.scrollTo({ top: 0, behavior: 'auto' })
   }
 
   if (pathname === '/frontend/1') {
@@ -31,40 +35,27 @@ export default function App() {
     return <Frontend2Page />
   }
 
-  return (
-    <main className="min-h-screen bg-[#E8DCC7] p-8 text-[#3A2E24]">
-      <div className="mx-auto max-w-xl rounded-[24px] border border-[#B08B6E] bg-[#D4B895]/60 p-8">
-        <h1 className="text-2xl font-bold">Frontend Test Routes</h1>
-        <p className="mt-2 text-sm text-[#5E4E3E]">
-          Select a route to preview its page.
-        </p>
-        <ul className="mt-6 space-y-2">
-          <li>
-            <a
-              href="/frontend/1"
-              onClick={(e) => {
-                e.preventDefault()
-                navigate('/frontend/1')
-              }}
-              className="inline-block rounded-[16px] bg-[#606C38] px-4 py-2 text-sm font-medium text-[#E8DCC7] hover:bg-[#4E582D]"
-            >
-              /frontend/1 — Online Courier Management Hero
-            </a>
-          </li>
-          <li>
-            <a
-              href="/frontend/2"
-              onClick={(e) => {
-                e.preventDefault()
-                navigate('/frontend/2')
-              }}
-              className="inline-block rounded-[16px] bg-[#1D4ED8] px-4 py-2 text-sm font-medium text-white hover:bg-[#1E40AF]"
-            >
-              /frontend/2 — Online Courier Management Hero
-            </a>
-          </li>
-        </ul>
-      </div>
-    </main>
-  )
+  if (pathname === '/frontend/3') {
+    return <Frontend3Page />
+  }
+
+  if (pathname === '/frontend/4/dashboard') {
+    return <DashboardPage onNavigate={navigate} homePath="/frontend/4" />
+  }
+
+  if (pathname === '/frontend/4') {
+    return (
+      <HeroPage
+        onNavigate={navigate}
+        homePath="/frontend/4"
+        dashboardPath="/frontend/4/dashboard"
+      />
+    )
+  }
+
+  if (pathname === '/dashboard') {
+    return <DashboardPage onNavigate={navigate} homePath="/" />
+  }
+
+  return <HeroPage onNavigate={navigate} homePath="/" dashboardPath="/dashboard" />
 }
