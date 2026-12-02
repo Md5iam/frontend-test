@@ -6,6 +6,7 @@ import { DashboardPage } from './pages/frontend-4/DashboardPage'
 import { HeroPage } from './pages/frontend-4/HeroPage'
 import Frontend5Page from './pages/frontend-5/Frontend5Page'
 import Frontend6Page from './pages/frontend-6/Frontend6Page'
+import HeroOne from '@/components/ui/hero-01'
 
 function normalizePath(pathname: string): string {
   const trimmed = pathname.replace(/\/+$/, '')
@@ -47,6 +48,10 @@ export default function App() {
 
   if (pathname === '/frontend/6') {
     return <Frontend6Page />
+  }
+
+  if (pathname === '/frontend/7') {
+    return <HeroOne />
   }
 
   if (pathname === '/frontend/4/dashboard') {
