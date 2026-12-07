@@ -1,0 +1,57 @@
+- region "Hero Section" [ref=e2]:
+  - generic [ref=e3]:
+    - button "Introducing Autonomous Dispatch 2.0" [ref=e5] [cursor=pointer]
+    - heading "Deliver every parcel faster and smarter in real time" [level=1] [ref=e11]
+    - paragraph [ref=e12]: Automate courier dispatch, live GPS tracking, and proof-of-delivery workflows with zero infrastructure overhead. Built for modern logistics teams that move fast.
+    - generic [ref=e13]:
+      - link "Start Free Dispatch Trial" [ref=e14] [cursor=pointer]:
+        - /url: "#dispatch-preview"
+      - button "Run Live Dispatch Demo" [ref=e18] [cursor=pointer]
+    - paragraph [ref=e22]: No credit card required · 5,000 free shipments tracked every month
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - generic [ref=e27]: courier-dispatch-console.tsx
+        - generic [ref=e32]: Live Fleet · 142 Riders
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - generic [ref=e37]: "Try dispatch:"
+          - tablist "Courier dispatch presets" [ref=e38]:
+            - tab "Assign Nearest Rider" [selected] [ref=e39] [cursor=pointer]
+            - tab "Optimize Multi-Stop Route" [ref=e40] [cursor=pointer]
+            - tab "Verify Proof of Delivery" [ref=e41] [cursor=pointer]
+        - generic [ref=e42]:
+          - generic [ref=e43]: "AWB #PP-48291 · Downtown Express → Sector 7 Hub (2.4 kg)"
+          - button "Run Dispatch" [ref=e49] [cursor=pointer]
+        - generic [ref=e53]: "Assigned to Rider #14 (A. Rahman · 0.6 km away). ETA updated to 18 mins with live GPS tracking link."
+        - generic [ref=e59]:
+          - generic [ref=e60]:
+            - generic [ref=e61]: On-Time SLA
+            - generic [ref=e62]: 99.2%
+          - generic [ref=e63]:
+            - generic [ref=e64]: Avg. Pickup
+            - generic [ref=e65]: 11 min
+          - generic [ref=e66]:
+            - generic [ref=e67]: Active Hubs
+            - generic [ref=e68]: 24 Zones
+    - region "Interactive Delivery Volume Chart" [ref=e69]:
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - heading "Line Chart - Interactive" [level=2] [ref=e73]
+            - paragraph [ref=e74]: Showing total parcels dispatched for the last 3 months
+          - tablist "Shipment series" [ref=e75]:
+            - tab "Express Parcels 24,828" [ref=e76] [cursor=pointer]:
+              - generic [ref=e77]: Express Parcels
+              - generic [ref=e78]: 24,828
+            - tab "Same-Day Drops 25,010" [active] [selected] [ref=e79] [cursor=pointer]:
+              - generic [ref=e80]: Same-Day Drops
+              - generic [ref=e81]: 25,010
+        - img "Interactive parcel delivery line chart" [ref=e84]:
+          - generic [ref=e97]:
+            - generic [ref=e98]: Apr 1
+            - generic [ref=e99]: Apr 15
+            - generic [ref=e100]: May 1
+            - generic [ref=e101]: May 15
+            - generic [ref=e102]: Jun 1
+            - generic [ref=e103]: Jun 15
+            - generic [ref=e104]: Jun 30

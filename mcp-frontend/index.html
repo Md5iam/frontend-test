@@ -157,6 +157,42 @@
           </div>
         </div>
       </div>
+
+      <!-- shadcn/ui Line Chart - Interactive (Courier Volume) -->
+      <section id="analytics-chart" class="chart-section reveal" style="--delay: 0.42s" aria-label="Interactive Delivery Volume Chart">
+        <div class="chart-card">
+          <div class="chart-header">
+            <div class="chart-title-group">
+              <h2 class="chart-title">Line Chart - Interactive</h2>
+              <p class="chart-description">Showing total parcels dispatched for the last 3 months</p>
+            </div>
+            <div class="chart-tabs" role="tablist" aria-label="Shipment series">
+              <button type="button" class="chart-tab" data-series="express" data-active="true" role="tab" aria-selected="true">
+                <span class="chart-tab-label">Express Parcels</span>
+                <span id="total-express" class="chart-tab-value">24,834</span>
+              </button>
+              <button type="button" class="chart-tab" data-series="sameday" data-active="false" role="tab" aria-selected="false">
+                <span class="chart-tab-label">Same-Day Drops</span>
+                <span id="total-sameday" class="chart-tab-value">25,110</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="chart-content">
+            <div id="chart-container" class="chart-container">
+              <svg id="line-chart-svg" class="line-chart-svg" viewBox="0 0 840 250" preserveAspectRatio="none" role="img" aria-label="Interactive parcel delivery line chart"></svg>
+              <div id="chart-tooltip" class="chart-tooltip" hidden>
+                <div id="tooltip-date" class="tooltip-date"></div>
+                <div class="tooltip-row">
+                  <span id="tooltip-swatch" class="tooltip-swatch"></span>
+                  <span id="tooltip-label" class="tooltip-label"></span>
+                  <span id="tooltip-value" class="tooltip-value"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </div>
   </section>
 
