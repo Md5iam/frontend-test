@@ -1,0 +1,35 @@
+- region "Hero Section" [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - button "Introducing Autonomous Dispatch 2.0" [ref=f1e5] [cursor=pointer]
+    - heading "Deliver every parcel faster and smarter in real time" [level=1] [ref=f1e11]
+    - paragraph [ref=f1e12]: Automate courier dispatch, live GPS tracking, and proof-of-delivery workflows with zero infrastructure overhead. Built for modern logistics teams that move fast.
+    - generic [ref=f1e13]:
+      - link "Start Free Dispatch Trial" [ref=f1e14] [cursor=pointer]:
+        - /url: "#dispatch-preview"
+      - button "Run Live Dispatch Demo" [ref=f1e18] [cursor=pointer]
+    - paragraph [ref=f1e22]: No credit card required · 5,000 free shipments tracked every month
+    - generic [ref=f1e25]:
+      - generic [ref=f1e26]:
+        - generic [ref=f1e27]: courier-dispatch-console.tsx
+        - generic [ref=f1e32]: Live Fleet · 142 Riders
+      - generic [ref=f1e35]:
+        - generic [ref=f1e36]:
+          - generic [ref=f1e37]: "Try dispatch:"
+          - tablist "Courier dispatch presets" [ref=f1e38]:
+            - tab "Assign Nearest Rider" [selected] [ref=f1e39] [cursor=pointer]
+            - tab "Optimize Multi-Stop Route" [ref=f1e40] [cursor=pointer]
+            - tab "Verify Proof of Delivery" [ref=f1e41] [cursor=pointer]
+        - generic [ref=f1e42]:
+          - generic [ref=f1e43]: "AWB #PP-48291 · Downtown Express → Sector 7 Hub (2.4 kg)"
+          - button "Run Dispatch" [ref=f1e49] [cursor=pointer]
+        - generic [ref=f1e53]: "Assigned to Rider #14 (A. Rahman · 0.6 km away). ETA updated to 18 mins with live GPS tracking link."
+        - generic [ref=f1e59]:
+          - generic [ref=f1e60]:
+            - generic [ref=f1e61]: On-Time SLA
+            - generic [ref=f1e62]: 99.2%
+          - generic [ref=f1e63]:
+            - generic [ref=f1e64]: Avg. Pickup
+            - generic [ref=f1e65]: 11 min
+          - generic [ref=f1e66]:
+            - generic [ref=f1e67]: Active Hubs
+            - generic [ref=f1e68]: 24 Zones

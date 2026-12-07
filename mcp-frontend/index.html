@@ -3,86 +3,163 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Area — Browse everything.</title>
+  <title>ParcelPulse — Online Courier Management System</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="navbar">
-    <a href="#" class="logo">Area</a>
+  <section class="hero-section" aria-label="Hero Section">
+    <!-- Subtle Grid & Radial Spotlight Background -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="bg-grid"></div>
+      <div class="bg-spotlight"></div>
+      <div class="bg-orb bg-orb-left"></div>
+      <div class="bg-orb bg-orb-right"></div>
+    </div>
 
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="#benefits">Benefits</a>
-      <a href="#specifications">Specifications</a>
-      <a href="#how-to">How-to</a>
-      <a href="#contact">Contact Us</a>
-    </nav>
+    <div class="hero-container">
+      <!-- Announcement Badge -->
+      <div class="reveal" style="--delay: 0s">
+        <button type="button" id="badge-btn" class="badge-btn">
+          <svg class="icon-sm icon-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3Z"/>
+          </svg>
+          <span>Introducing Autonomous Dispatch 2.0</span>
+          <svg class="icon-sm icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
+        </button>
+      </div>
 
-    <a href="#learn-more" class="cta-btn">
-      <span>Learn More</span>
-      <span class="arrow" aria-hidden="true">↗</span>
-    </a>
-  </header>
+      <!-- Headline -->
+      <h1 class="hero-title reveal" style="--delay: 0.08s">
+        Deliver every parcel
+        <span class="title-gradient">faster and smarter</span>
+        in real time
+      </h1>
 
-  <main class="hero">
-    <h1 class="hero-title">Browse everything.</h1>
+      <!-- Subheadline -->
+      <p class="hero-subtitle reveal" style="--delay: 0.16s">
+        Automate courier dispatch, live GPS tracking, and proof-of-delivery workflows
+        with zero infrastructure overhead. Built for modern logistics teams that move fast.
+      </p>
 
-    <section class="showcase" aria-label="Product overview dashboard preview">
-      <div class="sage-backdrop" aria-hidden="true"></div>
+      <!-- Dual CTA Buttons -->
+      <div class="hero-actions reveal" style="--delay: 0.24s">
+        <a href="#dispatch-preview" id="primary-cta" class="btn-primary">
+          <span>Start Free Dispatch Trial</span>
+          <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+          </svg>
+        </a>
 
-      <div class="tablet-frame">
-        <div class="tablet-screen">
-          <div class="sky-bg" aria-hidden="true">
-            <div class="cloud cloud-1"></div>
-            <div class="cloud cloud-2"></div>
-            <div class="cloud cloud-3"></div>
-            <div class="hill"></div>
-          </div>
+        <button type="button" id="secondary-cta" class="btn-secondary">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="6 3 20 12 6 21 6 3"/>
+          </svg>
+          <span>Run Live Dispatch Demo</span>
+        </button>
+      </div>
 
-          <div class="dashboard-ui">
-            <div class="breadcrumb">Reports &rsaquo; <span>Overview</span></div>
+      <!-- Micro Footer Note -->
+      <p class="hero-note reveal" style="--delay: 0.3s">
+        No credit card required · 5,000 free shipments tracked every month
+      </p>
 
-            <div class="metric-row">
-              <div class="metric-group">
-                <span class="metric-value">78%</span>
-                <span class="metric-label">Efficiency Improvements</span>
+      <!-- Glassmorphic Product Preview Container -->
+      <div id="dispatch-preview" class="preview-wrapper reveal" style="--delay: 0.36s">
+        <div class="preview-outer">
+          <div class="preview-inner">
+            <!-- Window Top Bar -->
+            <div class="window-topbar">
+              <div class="window-dots-title">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="window-filename">courier-dispatch-console.tsx</span>
+              </div>
+              <div class="status-pill">
+                <span class="status-dot"></span>
+                <span>Live Fleet · 142 Riders</span>
+              </div>
+            </div>
+
+            <!-- Interactive Courier Workspace Body -->
+            <div class="workspace-body">
+              <!-- Preset Dispatch Pills -->
+              <div class="presets-row">
+                <span class="presets-label">Try dispatch:</span>
+                <div class="presets-list" role="tablist" aria-label="Courier dispatch presets">
+                  <button type="button" class="preset-btn active" data-index="0" role="tab" aria-selected="true">
+                    Assign Nearest Rider
+                  </button>
+                  <button type="button" class="preset-btn" data-index="1" role="tab" aria-selected="false">
+                    Optimize Multi-Stop Route
+                  </button>
+                  <button type="button" class="preset-btn" data-index="2" role="tab" aria-selected="false">
+                    Verify Proof of Delivery
+                  </button>
+                </div>
               </div>
 
-              <button type="button" class="region-pill">
-                <span>All Regions (33)</span>
-                <span class="caret" aria-hidden="true">▾</span>
-              </button>
-            </div>
+              <!-- Dispatch Command Box -->
+              <div class="command-box">
+                <div class="command-prompt">
+                  <svg class="icon-md icon-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16.5 9.4 7.55 4.24"/>
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                    <polyline points="3.29 7 12 12 20.71 7"/>
+                    <line x1="12" x2="12" y1="22" y2="12"/>
+                  </svg>
+                  <span id="prompt-text">AWB #PP-48291 · Downtown Express → Sector 7 Hub (2.4 kg)</span>
+                </div>
 
-            <div class="divider"></div>
+                <button type="button" id="run-dispatch-btn" class="run-btn">
+                  <svg id="run-icon" class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3l1.912 5.813a2 2 0 0 0 1.275 1.275L21 12l-5.813 1.912a2 2 0 0 0-1.275 1.275L12 21l-1.912-5.813a2 2 0 0 0-1.275-1.275L3 12l5.813-1.912a2 2 0 0 0 1.275-1.275L12 3Z"/>
+                  </svg>
+                  <span id="run-btn-label">Run Dispatch</span>
+                </button>
+              </div>
 
-            <div class="timeline-years">
-              <span>2021</span>
-              <span>2022</span>
-              <span>2023</span>
-              <span>2024</span>
-            </div>
+              <!-- Live Output Box -->
+              <div class="output-box" aria-live="polite">
+                <div id="output-content" class="output-success">
+                  <svg class="icon-md icon-emerald shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="m9 12 2 2 4-4"/>
+                  </svg>
+                  <span id="output-text">Assigned to Rider #14 (A. Rahman · 0.6 km away). ETA updated to 18 mins with live GPS tracking link.</span>
+                </div>
+              </div>
 
-            <div class="stem-chart" aria-hidden="true">
-              <div class="stem" style="left: 52%; height: 28%;"><span class="dot"></span></div>
-              <div class="stem" style="left: 55.5%; height: 48%;"><span class="dot"></span></div>
-              <div class="stem" style="left: 63.5%; height: 18%;"><span class="dot"></span></div>
-              <div class="stem" style="left: 70%; height: 64%;"><span class="dot"></span></div>
-              <div class="stem" style="left: 73.5%; height: 42%;"><span class="dot"></span></div>
-              <div class="stem" style="left: 77%; height: 39%;"><span class="dot"></span></div>
-              <div class="stem" style="left: 80.5%; height: 54%;"><span class="dot"></span></div>
-              <div class="stem" style="left: 83.5%; height: 86%;"><span class="dot"></span></div>
-              <div class="stem" style="left: 87%; height: 80%;"><span class="dot"></span></div>
+              <!-- Compact Courier Telemetry Strip -->
+              <div class="telemetry-strip">
+                <div class="telemetry-item">
+                  <span class="telemetry-label">On-Time SLA</span>
+                  <span class="telemetry-value">99.2%</span>
+                </div>
+                <div class="telemetry-item">
+                  <span class="telemetry-label">Avg. Pickup</span>
+                  <span class="telemetry-value">11 min</span>
+                </div>
+                <div class="telemetry-item">
+                  <span class="telemetry-label">Active Hubs</span>
+                  <span class="telemetry-value">24 Zones</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
 </body>
 </html>
