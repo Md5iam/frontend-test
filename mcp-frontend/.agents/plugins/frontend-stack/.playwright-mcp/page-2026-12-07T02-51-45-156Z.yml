@@ -1,0 +1,32 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "Area" [ref=e3] [cursor=pointer]:
+      - /url: "#"
+    - navigation "Main navigation" [ref=e4]:
+      - link "Benefits" [ref=e5] [cursor=pointer]:
+        - /url: "#benefits"
+      - link "Specifications" [ref=e6] [cursor=pointer]:
+        - /url: "#specifications"
+      - link "How-to" [ref=e7] [cursor=pointer]:
+        - /url: "#how-to"
+      - link "Contact Us" [ref=e8] [cursor=pointer]:
+        - /url: "#contact"
+    - link "Learn More" [ref=e9] [cursor=pointer]:
+      - /url: "#learn-more"
+      - generic [aria-hidden] [ref=e11]: ↗
+  - main [ref=e12]:
+    - heading "Browse everything." [level=1] [ref=e13]
+    - region "Product overview dashboard preview" [ref=e14]:
+      - generic [ref=e18]:
+        - generic [ref=e19]: Reports › Overview
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - generic [ref=e22]: 78%
+            - generic [ref=e23]: Efficiency Improvements
+          - button "All Regions (33)" [ref=e24] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e26]: ▾
+        - generic [ref=e28]:
+          - generic [ref=e29]: "2021"
+          - generic [ref=e30]: "2022"
+          - generic [ref=e31]: "2023"
+          - generic [ref=e32]: "2024"
